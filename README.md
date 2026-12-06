@@ -16,6 +16,7 @@ the day when someone enjoyed programming
 
 ## about tech
 - following trend is convenient, but we also need to observe the problems it brings.
+- Open Source Skepticism
 
 ## etc
 be self-sufficient is my hobby
