@@ -26,6 +26,7 @@ be self-sufficient is my hobby
 - Some projects are on Codeberg.
 
 <img width="100" alt="Image" src="https://github.com/user-attachments/assets/359e3024-7501-49e7-96d5-e5958179f814" />
+<img width="100" alt="ympixel" src="https://github.com/user-attachments/assets/add3e947-d075-457a-9b52-96e5544ad3b9" />
 
 - bye
 - May the programmer be blessed
