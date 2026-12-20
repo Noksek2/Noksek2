@@ -2,6 +2,7 @@
 - C/C++
 - Code Fundamentalism
 - Open Source Skepticism
+- Fake developers insult coding.
 
 ## etc
 be self-sufficient is my hobby.
