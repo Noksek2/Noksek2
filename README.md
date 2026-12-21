@@ -1,8 +1,10 @@
 ## Hell o World
-- make Toy/Tool with C/C++ or Programming Language
-- Code Fundamentalism
-- Open Source Skepticism
-- Fake developers insult coding.
+- C/C++ Romanticism, `and C#, Python for convenience.`
+- Less complex software implementation
+- Make system programming Toy/Tool (GUI, Graphic, Compiler, Console, etc).
+- `Code` Fundamentalism
+- Interested in Open Source Skepticism
+<!-- I deny ideology that insult coding, and pressure to use complex tech. -->
 
 ## etc
 be self-sufficient is my hobby.
@@ -15,4 +17,4 @@ be self-sufficient is my hobby.
 
 - So much to say that i cannot write in a single .md.
 - May Programmer be blessed.
-*2026/12/17*
+*2026/12/21*
