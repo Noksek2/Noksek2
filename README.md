@@ -1,8 +1,7 @@
 ## Hell o World
-- C/C++ Romanticism, `and C#, Python for convenience.`
+- Code Fundamentalism, C/C++ Romanticism, `and C#, Python for convenience.`
 - Less complex software implementation
-- Make system programming Toy/Tool (GUI, Graphic, Compiler, Console, etc).
-- `Code` Fundamentalism
+- Make system programming Toy/Tool
 - Interested in Open Source Skepticism
 <!-- I deny ideology that insult coding, and pressure to use complex tech. -->
 
