@@ -1,5 +1,5 @@
 ## Hell o World
-- C/C++
+- make Toy/Tool with C/C++ or Programming Language
 - Code Fundamentalism
 - Open Source Skepticism
 - Fake developers insult coding.
