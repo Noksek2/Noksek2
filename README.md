@@ -1,9 +1,10 @@
 ## Hell o World
 - Coding Lover, C/C++ Romanticism, `and C#, Python for convenience.`
-- Less complex software implementation
 - Make system programming Toy/Tool
+- Less complex software implementation
 - Interested in Open Source Skepticism
-<!-- I deny ideology that insult coding, and pressure to use complex tech. -->
+<!-- I deny ideology that insult coding, and pressure to use complex tech, at least in my project. -->
+<!-- ai dev sucks  -->
 
 ## etc
 be self-sufficient is my hobby.
