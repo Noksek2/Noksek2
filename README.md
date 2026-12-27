@@ -1,5 +1,5 @@
 ## Hell o World
-- Code Fundamentalism, C/C++ Romanticism, `and C#, Python for convenience.`
+- Coding Lover, C/C++ Romanticism, `and C#, Python for convenience.`
 - Less complex software implementation
 - Make system programming Toy/Tool
 - Interested in Open Source Skepticism
@@ -16,4 +16,4 @@ be self-sufficient is my hobby.
 
 - So much to say that i cannot write in a single .md.
 - May Programmer be blessed.
-*2026/12/21*
+*2026/12/27*
